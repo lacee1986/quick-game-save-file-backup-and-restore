@@ -1,0 +1,49 @@
+{
+  "defaultMaxBackupsToKeep": 30,
+  "games": [
+    {
+      "id": "days-gone",
+      "name": "Days Gone",
+      "subtitle": "Survival II / Permadeath",
+      "saveFolder": "",
+      "autoDetect": {
+        "type": "steamSubdir",
+        "basePath": "%LOCALAPPDATA%\\BendGame\\Saved",
+        "leafFolder": "SaveGames"
+      },
+      "backupFolder": "",
+      "maxBackupsToKeep": 30,
+      "processNames": [
+        "DaysGone"
+      ],
+      "gameDir": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Days Gone",
+      "exeRelativePath": "BendGame\\Binaries\\Win64\\DaysGone.exe",
+      "exePath": "",
+      "builtIn": true
+    },
+    {
+      "id": "mortal-shell-2",
+      "name": "Mortal Shell 2",
+      "subtitle": "Boss & Achievement Runs",
+      "saveFolder": "",
+      "autoDetect": {
+        "type": "candidates",
+        "paths": [
+          "%LOCALAPPDATA%\\MortalShell2\\Saved\\SaveGames",
+          "%LOCALAPPDATA%\\Sparta\\Saved\\SaveGames"
+        ]
+      },
+      "backupFolder": "",
+      "maxBackupsToKeep": 30,
+      "processNames": [
+        "MortalShell2",
+        "MortalShell2-Win64-Shipping",
+        "Sparta"
+      ],
+      "gameDir": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Sparta",
+      "exeRelativePath": "MortalShell2.exe",
+      "exePath": "",
+      "builtIn": true
+    }
+  ]
+}
