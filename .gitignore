@@ -1,0 +1,13 @@
+# Local user configurations (personal Steam IDs, usernames, local paths)
+config.ini
+config_ms2.ini
+
+# Local save backups and save files
+Backups/
+*.sav
+*.vdf
+
+# Windows shortcuts and OS clutter
+*.lnk
+Thumbs.db
+.DS_Store
