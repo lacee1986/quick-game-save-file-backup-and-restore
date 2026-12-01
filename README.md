@@ -3,7 +3,7 @@
 # 🛡️ Save Backup & Restore
 
 **Zero-dependency Windows multi-game save-file protection for PC (Steam & Custom Games)**  
-Single entry point with built-in **Days Gone** *(Survival II / Permadeath)*, **Mortal Shell 2** *(Boss & Achievement Runs)*, and **Custom Game** support
+Single entry point with built-in **Days Gone**, **Mortal Shell 2**, and **Custom Game** support
 
 <p>
   <a href="https://github.com/lacee1986/quick-game-save-file-backup-and-restore/releases/latest"><img src="https://img.shields.io/github/v/release/lacee1986/quick-game-save-file-backup-and-restore?style=for-the-badge&color=2EA44F" alt="Latest Release" /></a>
@@ -58,27 +58,6 @@ Single entry point with built-in **Days Gone** *(Survival II / Permadeath)*, **M
 - **🏷️ Custom Notes & Recursive Support** — Tag backups with readable labels (e.g. `before_sawmill_horde`, `Boss Attempt 1`) and back up flat or nested save folders cleanly with `backup_info.txt` manifests.
 - **🧹 Non-Destructive Retention** — `MaxBackupsToKeep` only prunes automated `Backup_*` folders; manual folders and `Safety_PreRestore_*` snapshots are never touched.
 - **📌 Native Windows Start Menu Shortcuts** — Run [`Install_Start_Menu_Shortcut.bat`](./Install_Start_Menu_Shortcut.bat) to add **Save Backup & Restore** plus per-game **Quick Backup** shortcuts with official game icons.
-
-### How It Works
-
-```mermaid
-flowchart LR
-    A["Launch Save_Backup_Restore.bat"] --> B{"games.json exists?"}
-    B -- "No" --> C["Copy games.example.json to games.json"]
-    B -- "Yes" --> D["Load game profiles"]
-    C --> D
-    D --> E["Game Selector: 1 Days Gone / 2 Mortal Shell 2 / 3 Custom"]
-    E -- "3 Custom" --> F["Custom Game Wizard -> Save to games.json"]
-    F --> G["Game Action Menu"]
-    E -- "1 or 2 or Saved Game" --> G
-    G -- "Backup" --> H["Recursive copy to Backup_<timestamp>_<note>"]
-    H --> I["Write backup_info.txt & prune old Backup_*"]
-    G -- "Restore" --> J{"Game process running?"}
-    J -- "Yes" --> K["Warn & confirm before overwrite"]
-    J -- "No" --> L["Snapshot current saves to Safety_PreRestore_<timestamp>"]
-    K --> L
-    L --> M["Restore selected backup to SaveFolder"]
-```
 
 ---
 
