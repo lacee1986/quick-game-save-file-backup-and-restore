@@ -6,6 +6,8 @@
 Single entry point with built-in **Days Gone** *(Survival II / Permadeath)*, **Mortal Shell 2** *(Boss & Achievement Runs)*, and **Custom Game** support
 
 <p>
+  <a href="https://github.com/lacee1986/quick-game-save-file-backup-and-restore/releases/latest"><img src="https://img.shields.io/github/v/release/lacee1986/quick-game-save-file-backup-and-restore?style=for-the-badge&color=2EA44F" alt="Latest Release" /></a>
+  <a href="./LICENSE"><img src="https://img.shields.io/github/license/lacee1986/quick-game-save-file-backup-and-restore?style=for-the-badge&color=blue" alt="License: MIT" /></a>
   <img src="https://img.shields.io/badge/Platform-Windows%2010%2F11-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Platform: Windows 10/11" />
   <img src="https://img.shields.io/badge/PowerShell-5.1%2B-5391FE?style=for-the-badge&logo=powershell&logoColor=white" alt="PowerShell 5.1+" />
   <img src="https://img.shields.io/badge/Store-Steam%20%26%20Any%20PC%20Game-1B2838?style=for-the-badge&logo=steam&logoColor=white" alt="Store: Steam and Any PC Game" />
@@ -19,16 +21,30 @@ Single entry point with built-in **Days Gone** *(Survival II / Permadeath)*, **M
 </p>
 
 <p>
+  <a href="#-screenshots">📸 Screenshots</a> •
   <a href="#-features">✨ Features</a> •
   <a href="#-quick-start">🚀 Quick Start</a> •
   <a href="#-supported-games--custom-profiles">🎮 Games & Custom Profiles</a> •
   <a href="#-configuration">⚙️ Configuration</a> •
   <a href="#-cli--hotkeys">💻 CLI & Hotkeys</a> •
   <a href="#-safety">🛡️ Safety</a> •
-  <a href="#-project-structure">📁 Project Structure</a>
+  <a href="#-project-structure">📁 Project Structure</a> •
+  <a href="#-license">📄 License</a>
 </p>
 
 </div>
+
+---
+
+## 📸 Screenshots
+
+**Game Selector (Single Entry Point)**
+
+![Game Selector](./assets/game-selector.png)
+
+**Per-Game Backup & Restore Menu**
+
+![Game Action Menu](./assets/game-menu.png)
 
 ---
 
@@ -68,7 +84,16 @@ flowchart LR
 
 ## 🚀 Quick Start
 
-1. **Download or clone** this repository anywhere on your PC (for example `D:\Tools\SaveBackupAndRestore`).
+1. **Download or clone** this repository anywhere on your PC (for example `D:\Tools\SaveBackupAndRestore`):
+   - **Option A — ZIP**: Grab the archive from the [Latest Release](https://github.com/lacee1986/quick-game-save-file-backup-and-restore/releases/latest) page and extract it.
+   - **Option B — Git**:
+     ```powershell
+     git clone https://github.com/lacee1986/quick-game-save-file-backup-and-restore.git
+     ```
+
+> [!IMPORTANT]
+> **Windows Downloaded ZIP Notice**: Windows marks `.bat` and `.ps1` files downloaded in a `.zip` from the internet, which can trigger a *"Windows protected your PC"* SmartScreen prompt. Before extracting, right-click the downloaded `.zip` → **Properties** → check **Unblock** → **Apply** (or click **More info → Run anyway** on first launch).
+
 2. **Double-click [`Save_Backup_Restore.bat`](./Save_Backup_Restore.bat)**:
    - On first run, it automatically copies [`games.example.json`](./games.example.json) → `games.json`.
    - Choose **`[1]` Days Gone**, **`[2]` Mortal Shell 2**, or **`[3]` Custom** to add your own game.
@@ -237,10 +262,20 @@ Backups/
 ```text
 SaveBackupAndRestore/
 ├── .gitignore                        # Ignores local games.json, Backups/, *.sav, *.lnk
+├── LICENSE                           # MIT License
 ├── README.md                         # Documentation
+├── assets/
+│   ├── game-selector.png             # Game selector screenshot
+│   └── game-menu.png                 # Per-game backup/restore menu screenshot
 ├── games.example.json                # Default multi-game profile template
 ├── SaveBackup.ps1                    # Unified multi-game backup, restore & selector engine
 ├── Save_Backup_Restore.bat           # Single entry point launcher
 ├── Install_Start_Menu_Shortcut.ps1   # Start Menu & optional Quick Backup shortcut installer
 └── Install_Start_Menu_Shortcut.bat   # Shortcut installer launcher
 ```
+
+---
+
+## 📄 License
+
+Distributed under the MIT License. See [`LICENSE`](./LICENSE) for details.
